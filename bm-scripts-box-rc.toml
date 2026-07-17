@@ -2,7 +2,7 @@
 id = "d7a55286-7417-46e5-a4e3-59bd2adc991c"              
 name = "记事本"                                    
 desc = "windows记事本，利用盒子的快捷键或右键菜单、可以实现随处打开记事本"                                  
-version = "0.2.1"                                        
+version = "1.0.0"                                        
 icon = "notepad.png"                                 
 
 [bmscriptsbox.runtime]
@@ -11,17 +11,13 @@ language_version = '>=0.0.0'
 entry = "OpenNotepad.bat"     
 terminal = "never"                       
  
-
 [bmscriptsbox.triggers.context_menu]                   
 enabled = true                                 
 targets = ["background"]                       
 
-
 [bmscriptsbox.triggers.shortcut]                          
 enabled = true                                  
 input_type = ""                       
-
-
 
          
 
